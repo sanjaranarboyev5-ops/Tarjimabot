@@ -1,0 +1,23 @@
+{
+  "name": "tarjima-bot",
+  "version": "1.0.0",
+  "description": "Professional Telegram translation bot powered by Google Gemini",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test dist-test/tests/utils.test.js dist-test/tests/storage.test.js dist-test/tests/bot.test.js dist-test/tests/google-translator.test.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "grammy": "^1.35.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
